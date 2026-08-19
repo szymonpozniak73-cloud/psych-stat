@@ -1,0 +1,12 @@
+---
+title: "Statystyka dla psychologów"
+---
+
+Ta strona zawiera materiały do nauki podstaw statystyki dla osób studiujących psychologię.
+
+Statystyka pomaga odpowiadać na pytania badawcze, porządkować dane i rozumieć wyniki badań empirycznych.
+
+## Tematy
+
+- [Wprowadzenie](wprowadzenie.qmd)
+- [Statystyki opisowe](statystyki-opisowe.qmd)

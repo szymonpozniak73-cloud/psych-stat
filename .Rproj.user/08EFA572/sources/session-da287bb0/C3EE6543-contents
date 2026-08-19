@@ -1,0 +1,22 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Statystyka dla psychologów"
+  page-navigation: true
+  navbar:
+    left:
+      - href: index.qmd
+        text: Start
+      - href: wprowadzenie.qmd
+        text: Wprowadzenie
+      - href: statystyki-opisowe.qmd
+        text: Statystyki opisowe
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    lang: pl
